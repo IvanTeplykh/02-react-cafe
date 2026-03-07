@@ -1,6 +1,11 @@
+import type { VoteType } from "../../types/votes";
 import css from "./VoteOptions.module.css";
-import type { VoteOptionsProps } from "../../types/votes";
 
+interface VoteOptionsProps {
+    onVote: (vote: VoteType) => void;
+    onReset: () => void;
+    canReset: boolean;
+}
 
 const VoteOptions = ({onVote, onReset, canReset}: VoteOptionsProps) => {
     return (
