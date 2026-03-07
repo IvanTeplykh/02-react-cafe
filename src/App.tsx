@@ -1,10 +1,10 @@
 import { useState } from 'react';
 import css from './App.module.css'
 import type { Votes, VoteType } from './types/votes';
-import CafeInfo from './w2/CafeInfo/CafeInfo.tsx';
-import VoteOptions from './w2/VoteOptions/VoteOptions.tsx';
-import VoteStats from './w2/VoteStats/VoteStats.tsx';
-import Notification from './w2/Notification/Notification.tsx';
+import CafeInfo from './components/CafeInfo/CafeInfo.tsx';
+import VoteOptions from './components/VoteOptions/VoteOptions.tsx';
+import VoteStats from './components/VoteStats/VoteStats.tsx';
+import Notification from './components/Notification/Notification.tsx';
 
 function App() {
 
